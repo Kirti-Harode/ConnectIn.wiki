@@ -16,6 +16,7 @@
 
 * index on `session_token`, `email` unique: true
 * index on `first_name`, `last_name`, `job_title`, `company_name`
+* `has_many` connections, likes, posts, comments
 
 ## **`posts`**
 
@@ -30,6 +31,7 @@
 
 * `author_id` references users
 * index on `author_id`
+* `belongs_to` user
 
 ## **`connections`**
 
@@ -41,8 +43,37 @@
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
+* index on `user_id` 
+* `user_id`, `connected_user` references users
 
 ## **`likes`**
 
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, unique, primary key  |
+| `user_id`     | integer   | not null, indexed, foreign_key |
+| `post_id`     | integer   | not null, indexed, foreign_key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* `user_id` references users
+* `post_id` references chirps
+* index on `post_id`, `user_id`, `unique true`
+* `belongs_to` user, post
 
 ## **`comments`**
+
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, unique, primary key  |
+| `comment_author_id` | integer   | not null, indexed, foreign_key |
+| `post_id`           | integer   | not null, indexed, foreign_key |
+| `post_author_id`    | integer   | not null, indexed, foreign_key |
+| `body`              | string    | not null                       |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
+* index on `post_id`, `comment_author_id`, `post_author_id`
+* `post_id`, `post_author_id` references posts
+* `comment_author_id` references users
+* `belongs_to` user, post
