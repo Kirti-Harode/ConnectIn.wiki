@@ -30,3 +30,6 @@ ConnectIn is a LinkedIn clone, a social media platform that is for Software engi
 ## 7. Posts (02/4/22, 2 days)
 * Logged in user will be able to create/edit/delete/view post.
 * Logged in users will see posts in their feed.
+
+## 8. Production README (1 day)
+* Update production readme to reflect all the aspects of the project.
