@@ -2,7 +2,7 @@
 
 # ConnectIn Design Documents
   * [MVP List](https://github.com/Kirti-Harode/ConnectIn/wiki/MVP-List)
-  * [Database Schema]()
+  * [Database Schema](https://github.com/Kirti-Harode/ConnectIn/wiki/Database-Schema)
   * [Sample State]()
   * [Backend Routes]()
   * [Frontend Routes and Components]()
