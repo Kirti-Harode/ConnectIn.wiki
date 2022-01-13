@@ -84,7 +84,7 @@
 
 ## **`companies`**
 
-| **column name**| **data type** | **details**                        |
+| ### **column name**| ### **data type** | ### **details**                        |
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, unique, primary key  |
 | `company_name`      | string    | not null, indexed,unique       |
