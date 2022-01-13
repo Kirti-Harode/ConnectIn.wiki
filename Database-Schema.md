@@ -80,3 +80,17 @@
 * `post_id`, `post_author_id` references posts
 * `comment_author_id` references users
 * `belongs_to` user, post
+
+
+## **`companies`**
+
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, unique, primary key  |
+| `company_name`      | string    | not null, indexed,unique       |
+| `size`              | integer   | not null                       |
+| `location`          | string    | not null                       |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
+* index on company `id`, `company_name`, unique true
