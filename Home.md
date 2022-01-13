@@ -1,4 +1,4 @@
-## Welcome to the ConnectIn wiki!
+###  Welcome to the ConnectIn wiki!
 
   * [MVP List]()
 
