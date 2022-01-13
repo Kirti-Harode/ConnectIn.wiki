@@ -2,6 +2,7 @@
 
 | **column name**            | **datatype**  | **details**|   
 |-----------------|----------|-------------------------------|
+| `id`              | integer  | not null, unique, primary key | 
 | `email`           | string   | not null, unique, indexed     | 
 | `first_name`      | string   | not null, indexed             | 
 | `last_name`       | string   | not null, indexed             |
@@ -15,3 +16,6 @@
 
 * index on `session_token`, `email` unique: true
 * index on `first_name`, `last_name`, `job_title`, `company_name`
+
+## **`posts`**
+
