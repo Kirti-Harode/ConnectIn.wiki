@@ -21,7 +21,7 @@
 
 ## **`posts`**
 
-| column name | data type | details                       |
+| **column name** | **datatype** | **details**                        |
 |-------------|-----------|-------------------------------|
 | `id`          | integer   | not null, unique, primary key |
 | `body`        | string    | not null                      |
@@ -37,7 +37,7 @@
 
 ## **`connections`**
 
-| column name    | data type | details                        |
+| **column name**    | **datatype** | **details**                        |
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, unique, primary key  |
 | `user_id`        | integer   | not null, indexed, foreign_key |
@@ -51,7 +51,7 @@
 
 ## **`likes`**
 
-| column name | data type | details                        |
+| **column name** | **datatype** | **details**                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, unique, primary key  |
 | `user_id`     | integer   | not null, indexed, foreign_key |
@@ -66,7 +66,7 @@
 
 ## **`comments`**
 
-| column name         | data type | details                        |
+| **column name**         | **datatype** | **details**                        |
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, unique, primary key  |
 | `comment_author_id` | integer   | not null, indexed, foreign_key |
@@ -84,7 +84,7 @@
 
 ## **`companies`**
 
-| **column name**.    | **data type** | **details**                |
+| **column name**    | **data type** | **details**                |
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, unique, primary key  |
 | `company_name`      | string    | not null, indexed,unique       |
