@@ -7,5 +7,11 @@
 | `last_name`       | string   | not null, indexed             |
 | `session_token`   | string   | not null, indexed             |
 | `password_digest` | string   | not null                      |
+| `job_title`       | string   | not null                      |
+| `company_name`    | string   | not null                      |
 | `created_at`      | datetime | not null                      |
 | `updated_at`      | datetime | not null                      |
+
+
+* index on `session_token`, `email` unique: true
+* index on `first_name`, `last_name`, `job_title`, `company_name`
