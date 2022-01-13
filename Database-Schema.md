@@ -18,6 +18,7 @@
 * index on `first_name`, `last_name`, `job_title`, `company_name`
 * `has_many` connections, likes, posts, comments
 
+
 ## **`posts`**
 
 | column name | data type | details                       |
@@ -33,6 +34,7 @@
 * index on `author_id`
 * `belongs_to` user
 
+
 ## **`connections`**
 
 | column name    | data type | details                        |
@@ -45,6 +47,7 @@
 
 * index on `user_id` 
 * `user_id`, `connected_user` references users
+
 
 ## **`likes`**
 
