@@ -19,3 +19,14 @@
 
 ## **`posts`**
 
+| column name | data type | details                       |
+|-------------|-----------|-------------------------------|
+| `id`          | integer   | not null, unique, primary key |
+| `body`        | string    | not null                      |
+| `author_id`   | integer   | not null, indexed, unique     |
+| `created_at`  | datetime  | not null                      |
+| `updated_at`  | datetime  | not null                      |
+
+
+* `author_id` references users
+* index on `author_id`
