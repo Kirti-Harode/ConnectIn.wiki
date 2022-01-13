@@ -1,6 +1,6 @@
 `## users`
 
-| id              | integer  | not null, unique, primary key |   |   |
+| **column name **            | **datatype**  | **details **|   |   |
 |-----------------|----------|-------------------------------|---|---|
 | `email`           | string   | not null, unique, indexed     |   |   |
 | `first_name`      | string   | not null, indexed             |   |   |
