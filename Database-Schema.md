@@ -1,6 +1,6 @@
 `## users`
 
-| **column name **            | **datatype**  | **details **|   |   |
+| **column name**            | **datatype**  | **details**|   |   |
 |-----------------|----------|-------------------------------|---|---|
 | `email`           | string   | not null, unique, indexed     |   |   |
 | `first_name`      | string   | not null, indexed             |   |   |
