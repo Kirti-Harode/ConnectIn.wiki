@@ -25,3 +25,6 @@
 * `PATCH/api/comments/:id` - Update user comment
 * `DELETE/api/comments/:id` - Delete a comment
 
+### **`likes`**
+* `POST/api/likes` - like a post
+* `DELETE/api/likes/:id` - unlike a post
