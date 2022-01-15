@@ -1,2 +1,4 @@
 + `/`
    * `splash`
++ `/login`
+   * `login`
