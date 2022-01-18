@@ -1,15 +1,15 @@
 + `/`
    * `splash`
-+ `/login`
+* `/login`
    * `SessionForm`
-+ `/signup`
+* `/signup`
    * `SessionForm`
-+  `/feed`
+* `/feed`
    * `PostIndex`
       * `PostIndexItem`
-+`/users/:userId`
+* `/users/:userId`
    * `ProfileComponent`
-+`PostIndex`
+* `PostIndex`
    * `PostIndexItem`
 /chirps/new
 ChirpForm
