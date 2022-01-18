@@ -138,7 +138,7 @@
       modal: "createPost"
     },
     errors: {
-      login: ["Couldn't find a FixedIn account associated with this email. Please try again."],
+      login: ["Couldn't find a ConnectIn account associated with this email. Please try again."],
       posts: ["Please enter some content."]
     }
 }
