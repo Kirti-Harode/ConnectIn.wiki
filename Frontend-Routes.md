@@ -7,10 +7,10 @@
 +  `/feed`
    * `PostIndex`
       * `PostIndexItem`
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
++`/users/:userId`
+   * `ProfileComponent`
++`PostIndex`
+   * `PostIndexItem`
 /chirps/new
 ChirpForm
 /chirps/:chirpId
