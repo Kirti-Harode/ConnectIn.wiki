@@ -1,12 +1,12 @@
 + `/`
    * `splash`
 + `/login`
-   *`SessionForm`
+   * `SessionForm`
 + `/signup`
    * `SessionForm`
-+  /feed
-   * PostIndex
-      * PostIndexItem
++  `/feed`
+   * `PostIndex`
+      * `PostIndexItem`
 /users/:userId
 ProfileComponent
 ChirpIndex
