@@ -10,6 +10,8 @@
 * `/feed`
    * `PostIndex`
       * `PostIndexItem`
+         * `Comments`
+         * `Likes`
 
 * `/users/:userId`
    * `ProfileComponent`
@@ -25,3 +27,8 @@
 
 * `/posts/:postId/edit`
    * `PostForm`
+
+* `/network/connections`
+   * `Connections`
+      * `ConnectionsIndex`
+         * `Connection`
