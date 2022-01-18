@@ -11,9 +11,9 @@
    * `ProfileComponent`
 * `PostIndex`
    * `PostIndexItem`
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+* `/post/new`
+   * `PostForm`
+* `/posts/:postId`
+   * `PostShow`
+* `/posts/:postId/edit`
+   * `PostForm`
