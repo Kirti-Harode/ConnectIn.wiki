@@ -100,25 +100,13 @@
                description: null
               }
         },
-        experience : {
-              5: {
-                  userId: 1,
-                  title: "Barrista", 
-                  company: "Starbucks", 
-                  location: "Jacksonville, Florida",
-                  startDate: "August 2014", 
-                  endDate: "June 2016",
-                  industry: "Food",
-                  description: "I made all the drinks on the floor"
-              }, 
+        experience : {              
               23: {
-                  userId: 1,
-                  title: "Sales Representative", 
-                  company: "Target", 
-                  location: "Fayetteville, North Carolina",
+                  userId: 4,
+                  title: "Software Engineer", 
+                  company: "Google",                   
                   startDate: "August 2017", 
                   endDate: "June 2020",
-                  industry: "Sales",
                   description: null
               },   
         }
