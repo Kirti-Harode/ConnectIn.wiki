@@ -1,8 +1,8 @@
  Welcome to the ConnectIn wiki!
+[LinkedIn](https://www.linkedin.com/)
 
 # ConnectIn Design Documents
 
-* [LinkedIn](https://www.linkedin.com/)
   * [MVP List](https://github.com/Kirti-Harode/ConnectIn/wiki/MVP-List)
   * [Database Schema](https://github.com/Kirti-Harode/ConnectIn/wiki/Database-Schema)
   * [Sample State](https://github.com/Kirti-Harode/ConnectIn/wiki/Sample-State)
