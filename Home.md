@@ -1,6 +1,6 @@
  Welcome to the ConnectIn wiki!
 
-[LinkedIn](https://www.linkedin.com/)
+[ConnectIn](https://connectedin.herokuapp.com/#/)
 
 # ConnectIn Design Documents
 
